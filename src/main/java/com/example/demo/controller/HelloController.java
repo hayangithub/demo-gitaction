@@ -8,7 +8,7 @@ public class HelloController {
 	
 	@GetMapping("/")
     public String hello() {
-        return "Hello from Spring Boot on AWS EC2!";
+        return "Hello from Spring Boot on AWS EC2! Test";
     }
 
 }
